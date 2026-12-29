@@ -16,3 +16,5 @@ class Solution:
                 res.append(value)
         
         return res
+
+# passed only 3/51 test cases.
